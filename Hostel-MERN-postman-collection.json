@@ -1,0 +1,908 @@
+{
+  "info": {
+    "name": "Hostel-MERN API (auto-generated)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST /register-admin (adminRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/register-admin",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "register-admin"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /update-admin (adminRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/update-admin",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "update-admin"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /get-admin (adminRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/get-admin",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "get-admin"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /get-hostel (adminRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/get-hostel",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "get-hostel"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /delete-admin (adminRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/delete-admin",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "delete-admin"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /mark (attendanceRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/mark",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "mark"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /get (attendanceRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/get",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "get"
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /update (attendanceRoutes.js)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/update",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "update"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /getHostelAttendance (attendanceRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/getHostelAttendance",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "getHostelAttendance"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /login (authRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/login",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "login"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /change-password (authRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/change-password",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "change-password"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /verifysession (authRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/verifysession",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "verifysession"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /register (complaintRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/register",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "register"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /hostel/ (complaintRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/hostel/",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "hostel"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /student (complaintRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/student",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "student"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /resolve (complaintRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/resolve",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "resolve"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /generate (invoiceRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/generate",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "generate"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /getbyid (invoiceRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/getbyid",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "getbyid"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /student (invoiceRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/student",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "student"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /update (invoiceRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/update",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "update"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /request (messoffRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/request",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "request"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /count (messoffRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/count",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "count"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /list (messoffRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/list",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "list"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /update (messoffRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/update",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "update"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /register (requestRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/register",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "register"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /getall (requestRoutes.js)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/getall",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "getall"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /register-student (studentRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/register-student",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "register-student"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /get-student (studentRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/get-student",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "get-student"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /get-all-students (studentRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/get-all-students",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "get-all-students"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /update-student (studentRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/update-student",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "update-student"
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /delete-student (studentRoutes.js)",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/delete-student",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "delete-student"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /csv (studentRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/csv",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "csv"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /register (suggestionRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/register",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "register"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /hostel (suggestionRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/hostel",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "hostel"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /student (suggestionRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/student",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "student"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /update (suggestionRoutes.js)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/update",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "update"
+          ]
+        }
+      }
+    }
+  ]
+}
